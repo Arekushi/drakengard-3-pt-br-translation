@@ -57,7 +57,21 @@ If you’d like to discuss this further, feel free to reach out on my Discord se
 🚧 More details soon...
 
 ## How to install the translation?
-🚧 More details soon...
+
+### On Drakengard 3 Recompiled ([dod3-recomp](https://github.com/soyjxck/dod3-recomp))
+1. **Through the launcher's Mods tab (recommended):**
+   - Download (or build with `python main.py builder pack-recomp`) the `DOD3-PT-BR.zip` archive.
+   - Open the `dod3-recomp` launcher, go to **Mods > Add Files**, and select `DOD3-PT-BR.zip`.
+   - The launcher automatically backs up the 1.01 update files and lets you toggle or remove the translation at any time.
+2. **Manual installation:**
+   - Back up `ALLMESSAGE_SF.XXX` and `MISSIONMESSAGE_SF.XXX` from:
+     `<dod3-recomp-folder>\game\disc\game\BLES00000\USRDIR\PATCH\SQEX03GAME\COOKEDPS3\`
+   - Copy `patch\ALLMESSAGE_SF.XXX` and `patch\MISSIONMESSAGE_SF.XXX` from this repository into that folder *(do not overwrite `PS3TOC.TXT`)*.
+   - You can also run `python main.py manager install --local` and point it to the folder containing `dod3.exe`.
+
+### On RPCS3
+- Run `python main.py manager install` (or `--local` for local `patch\` files) and point it to your RPCS3 root folder (`rpcs3.exe`).
+- Or manually copy `patch\ALLMESSAGE_SF.XXX` and `patch\MISSIONMESSAGE_SF.XXX` to `dev_hdd0\game\BLUS31197\USRDIR\PATCH\SQEX03GAME\COOKEDPS3\` (or `NPUB31251`).
 
 <br>
 

@@ -25,6 +25,12 @@ status = 'Gerando os arquivos...'
 finish = ':white_check_mark: Geração dos arquivos feita com [white on green] sucesso! [/]'
 failed = ':x: A geração de arquivos [white on red] falhou... [/]'
 
+[CLI.PACK_RECOMP]
+rule = ':package: [b]Empacotando mod para Drakengard 3 Recompiled (dod3-recomp)[/]'
+status = 'Empacotando...'
+finish = ':white_check_mark: Pacote [b]DOD3-PT-BR.zip[/] gerado com [white on green] sucesso! [/]'
+failed = ':x: O empacotamento [white on red] falhou... [/]'
+
 [CLI.INSTALL]
 rule = ':new_moon: [b]Instalando a tradução[/]'
 status = 'Instalando...'
@@ -44,9 +50,9 @@ finish = ':white_check_mark: Desinstalação feita com [white on green] sucesso!
 failed = ':x: Desinstalação [white on red] falhou... [/]'
 
 [CLI.RPCS3_PATH]
-not_found = ':stop_sign: O caminho onde o [i]RPCS3[/] está instalado [white on red] não [/] foi encontrado ou definido!'
-write_path = ':file_folder: Escreva o [b green]caminho[/] para a raíz do [i]RPCS3[/], por favor: '
+not_found = ':stop_sign: O caminho do [i]RPCS3[/] ou do [i]Drakengard 3 Recompiled (dod3-recomp)[/] [white on red] não [/] foi encontrado ou definido!'
+write_path = ':file_folder: Escreva o [b green]caminho[/] para a pasta raíz do [i]RPCS3[/] ou do [i]dod3-recomp[/], por favor: '
 path_error = ''':x: [b red]Não é um caminho válido![/]
-:scroll: É [b yellow]necessário[/] que a [white on blue b] pasta [/] tenha os seguintes itens:'''
-d3_error = ':x: O caminho para o [i]RPCS3[/] é válido, porém você [b red] NÃO [/] installou o Drakengard 3 v1.01 [i]ainda[/], por favor, instale e repita o processo!'
-finish = ':white_check_mark: Caminho para o [i]RPCS3[/] atribuído com [white on green] sucesso! [/]'
+:scroll: É [b yellow]necessário[/] que a [white on blue b] pasta [/] tenha um dos seguintes arquivos:'''
+d3_error = ':x: O caminho informado é válido, porém você [b red] NÃO [/] instalou o Drakengard 3 v1.01 [i]ainda[/], por favor, instale e repita o processo!'
+finish = ':white_check_mark: Caminho atribuído com [white on green] sucesso! [/]'
