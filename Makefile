@@ -4,6 +4,9 @@ start:
 generate:
 	python main.py builder generate
 
+pack-recomp:
+	python main.py builder pack-recomp
+
 install:
 	python main.py manager install
 

@@ -18,6 +18,10 @@ sqex_exe_file = 'D3 Sqex03DataMessage.exe'
 rpcs3_required_files = [
     'rpcs3.exe'
 ]
+recomp_required_files = [
+    'dod3.exe'
+]
+recomp_zip_file = 'DOD3-PT-BR.zip'
 xxx_files = [
     'ALLMESSAGE_SF.XXX',
     'MISSIONMESSAGE_SF.XXX'
@@ -26,6 +30,7 @@ xxx_files = [
 [DEFAULT_PATHS]
 tomls = 'config\\toml'
 d3_sqex03game = 'dev_hdd0\\game\\<version>\\USRDIR\\PATCH\\SQEX03GAME\\COOKEDPS3'
+d3_recomp_sqex03game = 'game\\disc\\game\\BLES00000\\USRDIR\\PATCH\\SQEX03GAME\\COOKEDPS3'
 
 
 [D3]
